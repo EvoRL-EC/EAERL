@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+*.log
+~$*.xlsx
+/results/*.xlsx

@@ -1,0 +1,40 @@
+{
+    "workflow": {
+        "average_speed": 5000000000,
+        "slack_factor": 5
+    },
+    "vm": {
+        "local": {
+            "default_capacity": 3000000000
+        },
+        "edge": {
+            "bandwidth_min": 10000000,
+            "bandwidth_max": 20000000,
+            "capacity_min": 3000000000,
+            "capacity_max": 5000000000,
+            "distance_min": 150,
+            "distance_max": 250,
+            "sigma2": 1e-10,
+            "path_loss_exp": 3.6
+        },
+        "cloud": {
+            "bandwidth": 40000000,
+            "capacity_min": 15000000000,
+            "capacity_max": 30000000000,
+            "distance_min": 1000,
+            "distance_max": 1200,
+            "sigma2": 6e-11,
+            "path_loss_exp": 3.2
+        }
+    },
+    "energy": {
+        "upload_tx_power": 0.2,
+        "noise_thermal": 1e-13,
+        "noise_interference": 3e-10,
+        "kappa": 1e-28,
+        "edge_bs_tx_power": 10.0,
+        "cloud_bs_tx_power": 40.0,
+        "cloud_backhaul_delay": 0.1,
+        "path_loss_exp_default": 4
+    }
+}
