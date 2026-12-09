@@ -260,7 +260,7 @@ class AdamESOptimizer:
         self.best_individual = None
 
         self.population_size = config.get('population_size', 40)
-        self.sigma_init = config.get('sigma_init', 0.05)
+        self.sigma_init = config.get('sigma_init', 0.025)
         self.sigma_curr = self.sigma_init
         self.sigma_decay = config.get('sigma_decay', 0.999)
         self.sigma_min = config.get('sigma_min', 0.01)

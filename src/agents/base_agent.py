@@ -63,7 +63,7 @@ class ESAgentBase(BaseAgent):
         pass
 
     @abstractmethod
-    def mutate(self, noise_std: float = 0.05):
+    def mutate(self, noise_std: float = 0.025):
 
         pass
 

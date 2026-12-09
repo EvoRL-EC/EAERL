@@ -12,10 +12,10 @@ seed = 42
 alpha = 0.5
 # alpha = (0.2, 0.5, 0.8)
 
-noise_std = 0.05
+noise_std = 0.025
 # noise_std = (0.025, 0.05, 0.10)
 
-learning_rate = 0.005
+learning_rate = 0.01
 # learning_rate = (0.0025, 0.005, 0.01)
 
 environment = {'seed': 42,
@@ -29,8 +29,8 @@ environment = {'seed': 42,
 
 es = {'population_size': 50,
  'generations': 300,
- 'noise_std': 0.05,
- 'learning_rate': 0.005,
+ 'noise_std': 0.025,
+ 'learning_rate': 0.01,
  'sigma_decay': 0.999,
  'use_preference_ranking': False,
  'log_profile': 'prod',

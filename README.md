@@ -2,6 +2,8 @@
 
 EAERL schedules ready workflow tasks on local, edge and cloud resources. This repository contains the attention policy, evolutionary optimizer and event-driven scheduling simulator used in the paper.
 
+Default NES settings in `configs/parameters.py` use an initial noise standard deviation of 0.025, a learning rate of 0.01 and a noise decay of 0.999.
+
 ## Run a main-experiment instance
 
 From the repository root, use Python 3.10 and run the following commands. The example runs on CPU.

@@ -128,7 +128,7 @@ class ESAgent(ESAgentBase):
 
         return new_agent
 
-    def mutate(self, noise_std: float = 0.05):
+    def mutate(self, noise_std: float = 0.025):
 
         self.noise = {}
         for name, param in self.policy.named_parameters():
@@ -173,7 +173,7 @@ def compute_policy_size(self) -> int:
 def create_es_population(init_agent: ESAgent,
                          size: int = 40,
                          mutate_each: bool = True,
-                         noise_std: float = 0.05) -> list:
+                         noise_std: float = 0.025) -> list:
     population = []
     for i in range(size):
         agent = init_agent.clone()
